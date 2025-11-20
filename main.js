@@ -91,11 +91,13 @@ async function sendEmailForRow(row, email, code) {
   };
 
   try {
-    await emailjs.send(SERVICE_ID, TEMPLATE_ID, params, { publicKey: PUBLIC_KEY });
+    // Use correct EmailJS v4 signature: (serviceID, templateID, templateParams, publicKey)
+    await emailjs.send(SERVICE_ID, TEMPLATE_ID, params, PUBLIC_KEY);
     statusEl.className = "cell status success";
     statusEl.textContent = "Sent";
     return { success: true };
   } catch (err) {
+    console.error("EmailJS send error:", err);
     statusEl.className = "cell status error";
     statusEl.textContent = "Error";
     return { success: false };
