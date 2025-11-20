@@ -85,7 +85,7 @@ async function sendEmailForRow(row, email, code) {
   statusEl.textContent = "Sending...";
 
   const params = {
-    to_email: email,
+    email: email,
     code: code,
     message: `your code is: ${code}`
   };
