@@ -2,7 +2,7 @@ import emailjs from "@emailjs/browser";
 
 const PUBLIC_KEY = "D1wAeKPuOtK-IL3wc";
 const SERVICE_ID = "service_45r6lnt";
-const TEMPLATE_ID = "template_ubmkf2z";
+const TEMPLATE_ID = "template_0wy99ds";
 
 emailjs.init(PUBLIC_KEY);
 
